@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    color: white;
+    font-family: "Raleway", sans-serif;
+}
+
+nav{
+    height: 30px;
+    padding: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+nav ul{
+    display: flex;
+    justify-content: space-evenly;
+}
+nav ul li a{
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+nav ul li a:hover{
+    color: aqua;
+}
+.main{
+    margin-top: 50px;
+    width: 80%;
+    height: 550px;
+    margin-left: 10%;
+    border: 1px solid aqua;
+    border-radius: 7%;
+    
+}
+.info{
+    width: 98%;
+    margin-top: 10px;
+    height: 530px;
+    margin-left: 1%;
+    border: 1px solid aqua;
+    border-radius: 7%;
+}
+.info1{
+    margin-top: 20%;
+    margin-left: 10%;
+}
+.info1 span{
+    color: aqua;
+    font-size: 30px;
+}
+pre{
+    text-decoration: underline;
+    margin: 10px;
+}
+.image{
+    width: 30%;
+    height: 40%;
+    position: absolute;
+    right:15%;
+    bottom: 35%;
+    border-radius: 50%;
+}
+.image img{
+    position: absolute;
+    height: 100%;
+    border-radius:50%;
+    border: 5px dotted aqua;
+
+}
+.butt{
+    background-color: aqua;
+    border-radius: 10%;
+}
+.butt:hover{
+    background-color: white;
+    color: aqua;
+}
+.about{
+    padding-left: 20%;
+    padding-right: 20%;
+    padding-top: 5%;
+}
+.about h2{
+    width: 100%;
+    text-align: center;
+}
+.about span{
+    color: aqua;
+}
+.details{
+    font-size: 20px;
+}
+
+.photo{
+    width: 22%;
+    height: 180px;
+    padding: 1%;
+}
+footer{
+    width: 100%;
+    height: 330px;
+    opacity: 0.6;
+    text-align: center;
+    padding-top: 3%;
+    background-color: aqua;
+    
+}
+@media screen and (max-width:600px){
+    .photo{
+    width: 30%;
+    height: 100px;
+    padding: 1%;
+    
+    }
+    .info1{
+        flex-direction: column;
+    }
+    .image{
+    width: 35%;
+    height: 18%;
+    position: absolute;
+    /* right:11%; */
+    /* bottom: 63%; */
+    border-radius: 50%;
+   
+    }
+    .image img{
+    position: absolute;
+    height: 100%;
+    border-radius:50%;
+    border: 5px dotted aqua; */
+
+    }
+}
